@@ -92,6 +92,15 @@ WAVE ごとに一定確率で特殊 WAVE が発生します。内容は[特殊�
 
 通常の抽選でそれぞれ低確率で支給される特殊ブキです。高い攻撃力や攻撃範囲を持ちますが、扱いに慣れが必要です。専用の矢は配布されません。
 
+#### モータースピアー
+
+ネザライトの槍に激流のような突進機能を加えたブキです。
+
+- 右クリックを押し続けると、向いている方向へ前進します。
+- 突進中は前方の近距離にいる敵へ継続して攻撃し、少しノックバックさせます。
+- 槍をメインハンドから外すか、右クリックを離すと突進が止まります。
+- **使い方:** 敵の群れへ正面から突っ込む攻撃・移動用ブキです。通常の槍のような無敵効果はありません。
+
 #### ガトリング構想
 
 スニーク中に右クリックを 1 回押すと射撃モードに入り、矢を自動発射します。
@@ -191,8 +200,17 @@ WAVE 3 のクリア後、低確率で「狂乱のエヴォーカー」が出現�
 | ステータス | 転生回数、ランク、EXP、むぎPを確認します。 |
 | バフショップ | むぎPで次のゲームに使うバフを購入します。体力や移動能力などを強化できます。 |
 | 報酬交換所 | むぎPで独自エンチャントなどの報酬を購入します。 |
+| むぎPを譲渡 | オンラインの別プレイヤーへ、所持むぎPの一部または全額を送ります。 |
 | マッチングに参加 | ゲームのマッチングへ参加します。 |
 | 転生 | でんせつ EXP 999 のときに表示されます。実行前に確認画面があります。 |
+
+#### むぎPの譲渡方法
+
+1. メインメニューの「むぎPを譲渡」を選びます。
+2. 一覧から譲渡先のプレイヤーを選びます。譲渡相手はオンラインである必要があります。
+3. `1`、`10`、`100`、`500`、`1000` むぎPのいずれか、または「全額を譲渡」を選びます。
+
+所持むぎPが選択額に足りない場合は譲渡できません。自分自身への譲渡もできません。譲渡が完了すると、送った側と受け取った側の両方に通知されます。
 
 ### 湧き上限
 
@@ -335,6 +353,15 @@ While sneaking, press right-click once to enter firing mode and automatically fi
 - Firing mode ends when you stop sneaking or remove the weapon from your main hand.
 - It has powerful single-target damage at maximum rate. Sneaking slows movement, and frequent kills can fill your inventory with Golden Wheat unless you deliver often.
 
+#### Motor Spear
+
+A Netherite Spear fitted with a powered forward charge.
+
+- Hold right-click to move forward in the direction you are facing.
+- While charging, it repeatedly hits nearby enemies in front of you and knocks them back slightly.
+- The charge stops when you release right-click or stop holding the spear in your main hand.
+- **Tip:** Use it to drive through a group of enemies. It does not grant the invulnerability of the regular Trident.
+
 #### Spread Concept
 
 Each right-click fires 10 arrows in a spread. Holding right-click also fires repeatedly at intervals.
@@ -424,8 +451,17 @@ Open it with `/raimugirun menu`.
 | Status | View rebirth count, rank, EXP, and Mugi Points. |
 | Buff Shop | Spend Mugi Points on buffs for the next game, such as extra health or mobility. |
 | Reward Exchange | Spend Mugi Points on custom enchantments and other rewards. |
+| Transfer Mugi Points | Send some or all of your Mugi Points to another online player. |
 | Join Matchmaking | Enter matchmaking. |
 | Rebirth | Appears at Legend with 999 EXP and opens a confirmation screen. |
+
+#### Transfer Mugi Points
+
+1. Select **Transfer Mugi Points** in the main menu.
+2. Choose a recipient from the player list. The recipient must be online.
+3. Choose `1`, `10`, `100`, `500`, or `1000` points, or select **Transfer all**.
+
+You cannot transfer more points than you have or send points to yourself. Both players receive a confirmation message when the transfer succeeds.
 
 ### Spawn cap
 
